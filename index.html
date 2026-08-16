@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Isang Munting Pahina Para Sa’yo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #fff8f5;
+    color: #4a3f35;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+    background: linear-gradient(180deg, #ffe3ec, #fff8f5);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    color: #b85c7f;
+  }
+
+  header p {
+    margin-top: 0.5rem;
+    color: #7a6f69;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+
+  section {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    border: 2px solid #ffe3ec;
+    animation: fadeIn 0.8s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  section h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    color: #b85c7f;
+  }
+
+  button {
+    border: none;
+    border-radius: 999px;
+    padding: 0.6rem 1.2rem;
+    background: #ff9acb;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: 0.2s;
+  }
+
+  button:hover {
+    background: #ffcce1;
+    color: #b85c7f;
+  }
+
+  .hidden {
+    display: none;
+    margin-top: 0.8rem;
+    color: #555;
+  }
+
+  .tulip {
+    font-size: 2rem;
+    display: inline-block;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+  }
+
+  details {
+    margin-top: 0.6rem;
+    background: #fff2f7;
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #ffd6e8;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #b85c7f;
+  }
+
+  .banig {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/4f/Banig_weaving_pattern.jpg');
+    background-size: cover;
+    border-radius: 12px;
+    padding: 1rem;
+    margin-top: 1rem;
+    color: #fff;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px #000;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="tulip">🌷</div>
+  <h1>Isang Munting Pahina Para Sa’yo</h1>
+  <p>Cozy, cute, and made with a touch of Filipino warmth.</p>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>🌷 A Soft Little Greeting</h2>
+    <p>Hi. I made this because I wanted to give you something gentle — parang malamig na hangin sa umaga, or the feeling of tulips blooming quietly.</p>
+    <button onclick="document.getElementById('msg1').style.display='block'">
+      Open the message
+    </button>
+    <p id="msg1" class="hidden">
+      You deserve softness. You deserve calm moments. You deserve things that feel like home.
+    </p>
+  </section>
+
+  <section>
+    <h2>🇵🇭 A Touch of Filipino Culture</h2>
+    <details>
+      <summary>Click to reveal</summary>
+      <p>Filipino warmth is different — it’s the kind that says “Kumain ka na?” instead of “How are you?”  
+      It’s the kind that saves the last piece of food for you.  
+      It’s the kind that makes even small things feel meaningful.</p>
+    </details>
+
+    <div class="banig">
+      A small banig pattern — a reminder of home, craftsmanship, and comfort.
+    </div>
+  </section>
+
+  <section>
+    <h2>💗 A Heartfelt Moment</h2>
+    <p>Here’s a tiny interactive thing, parang harana but digital.</p>
+
+    <button onclick="document.getElementById('harana').style.display='block'">
+      Play the harana
+    </button>
+
+    <p id="harana" class="hidden">
+      🎶 *“Kung ako na lang sana ang iyong minamahal…”*  
+      Just kidding — no singing here.  
+      But here’s something real:  
+      <br><br>
+      You make things feel lighter.  
+      You make moments feel softer.  
+      And I hope this page makes your day feel a little brighter.
+    </p>
+  </section>
+
+  <section>
+    <h2>🌷 A Tulip Just for You</h2>
+    <p>Click the tulip to bloom it.</p>
+
+    <button onclick="document.getElementById('tulipBloom').style.display='block'">
+      🌷
+    </button>
+
+    <p id="tulipBloom" class="hidden">
+      🌷 *Bloom.*  
+      Just like you — quietly, beautifully, in your own time.
+    </p>
+  </section>
+
+</div>
+
+</body>
+</html>
